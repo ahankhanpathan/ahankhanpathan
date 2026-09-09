@@ -173,17 +173,4 @@ If you are interested in collaborating, discussing ideas, or connecting professi
 *Professional mindset, builder mentality, retro pixel energy.*
 
 </div>
-```
-
-A few notes:
-
-* I kept it **pixel/retro inspired** without directly using copyrighted Mario/Wreck-It Ralph art.
-* This is more **professional** than the reference while still looking cool.
-* Some stat cards may take a little time to appear after you add the README.
-
-If you want, next I can give you:
-
-1. a **stronger shorter GitHub bio**,
-2. the **best 6 repos to pin**, and
-3. a **v2 README** with even more game-like pixel styling.
 
