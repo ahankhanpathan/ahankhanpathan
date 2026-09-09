@@ -2,9 +2,9 @@
 
 # 👾 Hey, I'm Ahan
 
-### Software Engineer · Full-Stack Developer · AI/ML Builder
+### AI / GenAI Engineer · Junior Data Scientist · Production AI Builder
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=7C3AED&center=true&vCenter=true&width=900&lines=React+%7C+TypeScript+%7C+Python;Building+AI-powered+products;Full-Stack+%2B+AI+Engineering;Code.+Learn.+Build.+Repeat." alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=12&pause=1000&color=7C3AED&center=true&vCenter=true&width=900&lines=Agentic+AI+%7C+LangGraph+%7C+LangChain;MCP+%7C+RAG+%7C+FastAPI;Vision+AI+%7C+360%C2%B0+Pipelines;Python+%7C+PostgreSQL+%7C+Docker" alt="Typing SVG" />
 
 <br/>
 
@@ -28,64 +28,106 @@
 name: Ahan Khan Pathan
 location: Ahmedabad, India
 education: B.Tech CSE @ Nirma University
-role: Software Engineer / Full-Stack Developer
+current_role: Junior Data Scientist (AI Engineer / GenAI Engineer)
+company: VisiLean
 
-focus:
-  - React + TypeScript
-  - Full-stack product development
-  - AI / ML systems
-  - Data-driven applications
+specialization:
+  - Agentic AI pipelines
+  - LLM-powered backends
+  - MCP tool servers and guarded tool calling
+  - RAG and semantic retrieval
+  - Vision + reasoning systems
+  - ML prediction systems
 
-currently_leveling_up:
-  - AI Engineering
-  - System Design
-  - Production-quality software
-  - Open-source and portfolio projects
+stack:
+  - Python
+  - LangGraph / LangChain / MCP
+  - FastAPI / GraphQL / REST
+  - PostgreSQL / SQLAlchemy / MongoDB
+  - Docker / NGINX / OpenTelemetry
 
-mission: Build useful software that blends engineering, intelligence, and creativity.
+mission: Build production AI systems that are useful, grounded, observable, and reliable.
 ```
 
-I'm a developer focused on building **practical, polished, and scalable software**. My interests sit at the intersection of **frontend engineering, full-stack development, AI/ML, and intelligent products**.
+I'm an **AI/GenAI Engineer with hands-on production experience** building agentic AI pipelines, LLM-powered services, computer-vision systems, and ML-based prediction workflows.
 
-I enjoy taking an idea from concept to working product — designing the experience, building the system, and refining the details that make software feel complete.
+My work spans **LangGraph, LangChain, MCP, RAG, FastAPI, tool-calling agents, 360° vision pipelines, PostgreSQL, Docker, NGINX, and OpenTelemetry** — with a focus on owning systems end-to-end from architecture to deployment.
 
 ---
 
-## ⚡ Current Quest
+## ⚡ Current Quest — VisiLean
 
-- Building and refining **React + TypeScript** applications
-- Moving deeper into **AI Engineering** and AI-powered product development
-- Strengthening **system design, architecture, and production engineering** skills
-- Creating better-documented projects that clearly show how I think and build
+### 🤖 Agentic AI & LLM Systems
+- Design and maintain **LangGraph + LangChain** agentic pipelines behind a FastAPI-based conversational product assistant.
+- Build **MCP (Model Context Protocol) tool servers** with structured retrieval and guarded, confirm-before-write actions over GraphQL APIs.
+- Implement conversation continuation, filter merge, grounded retrieval, streaming step events, and idempotent write flows.
+- Create structured, token-efficient prompts with schema adherence and per-project token metering.
+
+### 👁️ Vision AI & Reality Capture
+- Build **RAG + two-model vision → reasoning fusion** pipelines for 360° construction progress analysis.
+- Classify building elements and build stages from 360° imagery and reconcile results with live project schedules.
+- Engineer multi-camera **360° image/video stitching** using FFmpeg v360, Laplacian-pyramid blending, fisheye fallbacks, and EXIF-driven camera detection.
+
+### 🧠 ML, Infrastructure & Reliability
+- Develop prediction systems combining **online learning (River / ARF)**, probabilistic inference, and LLM-generated reasoning.
+- Deliver multi-tenant PostgreSQL routing using **PgCat + async SQLAlchemy**.
+- Add **OpenTelemetry** tracing, metrics, and structured logging across services.
+- Containerize services with **Docker**, configure **NGINX**, and contribute production tests and React features.
 
 ---
 
 ## 🧰 Inventory / Tech Stack
 
-<div align="center">
+### AI / GenAI
+`LangGraph` · `LangChain` · `MCP` · `Agentic AI` · `Tool Calling` · `RAG` · `Vector Search` · `Semantic Search` · `Vision LLMs` · `Prompt Engineering` · `Groq API`
 
-<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css,mongodb,mysql,git,github,vscode,linux&perline=7" alt="Tech Stack" />
+### Backend / APIs
+`FastAPI` · `GraphQL` · `REST APIs` · `Async SQLAlchemy`
 
-</div>
+### Machine Learning / Vision
+`Graph Neural Networks` · `Probabilistic Inference` · `Online Learning` · `River / ARF` · `OpenCV` · `NumPy` · `FFmpeg` · `360° Stitching` · `YOLO`
 
-### Also working with
+### Data / Infrastructure
+`PostgreSQL` · `PgCat` · `MongoDB` · `MySQL` · `Firebase` · `Docker` · `NGINX` · `OpenTelemetry` · `Git / GitHub`
 
-`Machine Learning` · `NLP` · `Transformers` · `REST APIs` · `Data Analysis` · `Git Workflows` · `Agile Development`
+### Languages / Frontend
+`Python` · `Dart` · `C++` · `Java` · `PHP` · `React` · `Next.js` · `TailwindCSS` · `Flutter` · `HTML / CSS`
 
 ---
 
-## 🏆 Featured Builds
+## 🏆 Featured Build
 
-### 🧠 Recommendation System using Sentiment Analysis
-Hybrid recommendation work combining **sentiment analysis, NLP, collaborative/content-based methods, and recommendation logic** to make suggestions more context-aware.
+### 🧠 Hybrid Recommendation System with Sentiment Analysis & GNN
+**Python · PyTorch · Streamlit · Groq**
 
-### 🌾 Crop Yield Prediction
-A machine-learning project using agricultural and environmental data to study features and build predictive models for **crop-yield forecasting**.
+- Built a hybrid recommendation engine using **Sentence-BERT / MiniLM embeddings**, **GCN/GAT models with PyTorch Geometric**, and attention-based feature fusion.
+- Implemented **aspect-based sentiment analysis with Groq LLaMA 3** to extract fine-grained review sentiment and adjust recommendation scores dynamically.
+- Evaluated with **Precision@K, Recall@K, NDCG, F1, and catalog coverage**.
+- Generated explainable recommendations with natural-language rationale and shipped an interactive **Streamlit** UI.
 
-### 🧭 Career OS
-A GitHub-based personal operating system for maintaining **goals, learning progress, projects, decisions, and shared AI context** as a structured source of truth.
+---
 
-> More projects, experiments, and development work are available in my repositories.
+## 🧪 Engineering Highlights
+
+```text
+[█████████░] Agentic AI / LLM Systems
+[████████░░] Backend & API Engineering
+[███████░░░] Machine Learning / Vision AI
+[███████░░░] Data & Infrastructure
+[██████░░░░] Frontend / Product Integration
+```
+
+I care about more than getting an AI demo to work. I focus on **grounding, guardrails, observability, schema reliability, idempotency, cost control, testing, and production integration**.
+
+---
+
+## 💼 Experience Snapshot
+
+**Junior Data Scientist (AI Engineer / GenAI Engineer)**  
+VisiLean · Ahmedabad · **Jun 2025 – Present**
+
+**Flutter Trainee**  
+Masterly Solutions · Ahmedabad · **May 2024 – Jul 2024**
 
 ---
 
@@ -95,32 +137,18 @@ A GitHub-based personal operating system for maintaining **goals, learning progr
 
 <img src="https://img.shields.io/github/followers/ahankhanpathan?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
 <img src="https://img.shields.io/github/stars/ahankhanpathan?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars" alt="GitHub stars" />
-<img src="https://img.shields.io/badge/Public%20Repos-16-7C3AED?style=for-the-badge&logo=github" alt="Public repositories" />
 
 <br/><br/>
 
-> GitHub's contribution graph and activity history are available directly on my profile below this README.
+> My contribution graph and recent activity are available directly below this README on my GitHub profile.
 
 </div>
 
 ---
 
-## 🕹️ Next Level
-
-```text
-[████████░░] Full-Stack Engineering
-[███████░░░] AI Engineering
-[██████░░░░] System Design
-[████████░░] Product Building
-```
-
-My goal is to become the kind of engineer who can **understand a problem deeply, design a strong solution, and ship it end-to-end**.
-
----
-
 ## 🤝 Multiplayer Mode
 
-I'm open to connecting with developers, engineers, builders, and people working on interesting software or AI products.
+I'm open to connecting around **AI engineering, GenAI systems, agentic workflows, backend engineering, computer vision, and production ML**.
 
 <div align="center">
 
@@ -130,8 +158,8 @@ I'm open to connecting with developers, engineers, builders, and people working 
 
 <br/><br/>
 
-### ⭐ Code. Learn. Build. Repeat.
+### ⭐ Build systems. Ship reliably. Keep leveling up.
 
-`PLAYER 1 // ALWAYS LEVELING UP`
+`PLAYER 1 // AI ENGINEERING MODE`
 
 </div>
