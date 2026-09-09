@@ -2,175 +2,140 @@
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=220&section=header&text=Ahan%20Khan%20Pathan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20React%20%26%20TypeScript%20%7C%20AI%2FML&descAlignY=58&descAlign=50" alt="header" />
 
-# 👋 Hey, I'm Ahan
+# 👾 Hey, I'm Ahan
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=7C3AED&center=true&vCenter=true&width=1000&lines=Building+clean+and+impactful+software;React+%7C+TypeScript+%7C+Python;AI%2FML+Enthusiast;Full-stack+developer+with+a+retro+pixel+vibe" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=7C3AED&center=true&vCenter=true&width=900&lines=Software+Engineer+%2F+Full-Stack+Developer;React+%7C+TypeScript+%7C+Python;Building+AI-powered+products;Code.+Learn.+Build.+Repeat." alt="Typing SVG" />
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=ahankhanpathan&label=Profile%20Views&color=7c3aed&style=flat" alt="profile views" />
-  <a href="https://github.com/ahankhanpathan?tab=followers"><img src="https://img.shields.io/github/followers/ahankhanpathan?label=Followers&style=flat&color=0ea5e9" alt="followers" /></a>
-  <a href="https://github.com/ahankhanpathan"><img src="https://img.shields.io/github/stars/ahankhanpathan?affiliations=OWNER&style=flat&color=f59e0b" alt="stars" /></a>
-</p>
+<br/>
 
-<p>
-  <a href="https://www.linkedin.com/in/ahankhan-pathan-91959a265/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://ahankhanpathan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel" alt="Portfolio" /></a>
-  <a href="mailto:ahankhan2953@gmail.com"><img src="https://img.shields.io/badge/Email-ahankhan2953%40gmail.com-red?style=for-the-badge&logo=gmail" alt="Email" /></a>
-</p>
+<a href="https://www.linkedin.com/in/ahankhan-pathan-91959a265/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://ahankhanpathan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:ahankhan2953@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=ahankhanpathan&label=PROFILE%20VIEWS&color=7c3aed&style=flat-square" alt="profile views" />
+<img src="https://img.shields.io/github/followers/ahankhanpathan?label=FOLLOWERS&style=flat-square&color=0ea5e9" alt="followers" />
 
 </div>
 
 ---
 
-## 🕹️ Player 1 Loaded
+## 🎮 Player 1 Loaded
 
 ```yaml
 name: Ahan Khan Pathan
-education: B.Tech CSE @ Nirma University
 location: Ahmedabad, India
-role: Software Engineer / Full-Stack Developer
-focus:
-  - React and TypeScript development
-  - Full-stack web applications
-  - AI/ML projects and intelligent systems
-currently_building:
-  - Stronger product engineering skills
-  - AI-powered applications
-  - A standout GitHub and project portfolio
-career_goal: Build useful software that blends engineering, intelligence, and creativity
-
-
-I drafted a professional README for your profile with a **retro pixel / arcade vibe** and a cleaner, recruiter-friendly structure.
-
-I wasn’t able to complete the direct repo write in this run, so **paste this as `README.md` in `ahankhanpathan/ahankhanpathan`** and it will show on your profile immediately.
-
-````md
-<div align="center">
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=220&section=header&text=Ahan%20Khan%20Pathan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20React%20%26%20TypeScript%20%7C%20AI%2FML&descAlignY=58&descAlign=50" alt="header" />
-
-# 👋 Hey, I'm Ahan
-
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=14&pause=1000&color=7C3AED&center=true&vCenter=true&width=1000&lines=Building+clean+and+impactful+software;React+%7C+TypeScript+%7C+Python;AI%2FML+Enthusiast;Full-stack+developer+with+a+retro+pixel+vibe" alt="Typing SVG" />
-
-<p>
-  <img src="https://komarev.com/ghpvc/?username=ahankhanpathan&label=Profile%20Views&color=7c3aed&style=flat" alt="profile views" />
-  <a href="https://github.com/ahankhanpathan?tab=followers"><img src="https://img.shields.io/github/followers/ahankhanpathan?label=Followers&style=flat&color=0ea5e9" alt="followers" /></a>
-  <a href="https://github.com/ahankhanpathan"><img src="https://img.shields.io/github/stars/ahankhanpathan?affiliations=OWNER&style=flat&color=f59e0b" alt="stars" /></a>
-</p>
-
-<p>
-  <a href="https://www.linkedin.com/in/ahankhan-pathan-91959a265/"><img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" /></a>
-  <a href="https://ahankhanpathan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel" alt="Portfolio" /></a>
-  <a href="mailto:ahankhan2953@gmail.com"><img src="https://img.shields.io/badge/Email-ahankhan2953%40gmail.com-red?style=for-the-badge&logo=gmail" alt="Email" /></a>
-</p>
-
-</div>
-
----
-
-## 🕹️ Player 1 Loaded
-
-```yaml
-name: Ahan Khan Pathan
 education: B.Tech CSE @ Nirma University
-location: Ahmedabad, India
 role: Software Engineer / Full-Stack Developer
+
 focus:
-  - React and TypeScript development
-  - Full-stack web applications
-  - AI/ML projects and intelligent systems
-currently_building:
-  - Stronger product engineering skills
-  - AI-powered applications
-  - A standout GitHub and project portfolio
-career_goal: Build useful software that blends engineering, intelligence, and creativity
-````
+  - React + TypeScript
+  - Full-stack product development
+  - AI / ML systems
+  - Data-driven applications
 
-I'm a developer focused on building practical, polished, and scalable software.
-My main interests are **frontend engineering, full-stack product development, and AI/ML**.
-I enjoy turning ideas into clean user experiences and using code to solve real problems.
+currently_leveling_up:
+  - AI Engineering
+  - System Design
+  - Production-quality software
+  - Open-source and portfolio projects
 
----
+mission: Build useful software that blends engineering, intelligence, and creativity.
+```
 
-## 🚀 What I'm Working On
+I'm a developer focused on building **practical, polished, and scalable software**. My interests sit at the intersection of **frontend engineering, full-stack development, AI/ML, and intelligent products**.
 
-* Building and refining **React + TypeScript** applications
-* Growing towards **AI Engineering** and intelligent product development
-* Showcasing stronger work through **GitHub, portfolio projects, and better documentation**
-* Continuously improving problem-solving, system thinking, and software craftsmanship
+I enjoy taking an idea from concept to working product — designing the experience, building the system, and refining the details that make software feel complete.
 
 ---
 
-## 🧰 Tech Stack
+## ⚡ Current Quest
 
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css,mongodb,mysql,git,github,vscode,linux" />
-</p>
-
----
-
-## 🏆 Featured Projects
-
-### 1) Recommendation System using Sentiment Analysis
-
-A project combining **machine learning, sentiment analysis, and recommendation logic** to generate smarter suggestions from user opinions and data.
-
-### 2) Crop Yield Prediction
-
-A data-driven project focused on analyzing features and building predictive models for **agriculture and yield forecasting**.
-
-### 3) Career OS
-
-A structured personal system to organize **goals, growth, context, and long-term learning** using GitHub as a source of truth.
-
-> Explore more in my repositories section for additional academic, experimental, and development work.
+- Building and refining **React + TypeScript** applications
+- Moving deeper into **AI Engineering** and AI-powered product development
+- Strengthening **system design, architecture, and production engineering** skills
+- Creating better-documented projects that clearly show how I think and build
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ahankhanpathan&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahankhanpathan&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
-</div>
-
-<div align="center">
-  <img height="170" src="https://github-readme-streak-stats.herokuapp.com/?user=ahankhanpathan&theme=tokyonight&hide_border=true" alt="GitHub streak" />
-</div>
-
-<div align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahankhanpathan&theme=tokyo-night&hide_border=true" alt="activity graph" />
-</div>
-
----
-
-## 🎯 Current Goals
-
-* Contribute to more polished and production-quality projects
-* Strengthen **frontend and full-stack engineering** depth
-* Build more serious **AI/ML and data-driven applications**
-* Create a profile that clearly reflects my technical growth and direction
-
----
-
-## 🤝 Let's Connect
-
-If you are interested in collaborating, discussing ideas, or connecting professionally, feel free to reach out.
-
-* 🌐 Portfolio: [https://ahankhanpathan.vercel.app/](https://ahankhanpathan.vercel.app/)
-* 💼 LinkedIn: [https://www.linkedin.com/in/ahankhan-pathan-91959a265/](https://www.linkedin.com/in/ahankhan-pathan-91959a265/)
-* 📫 Email: [ahankhan2953@gmail.com](mailto:ahankhan2953@gmail.com)
-
----
+## 🧰 Inventory / Tech Stack
 
 <div align="center">
 
-### ⭐ Bonus Level
-
-**Code. Learn. Build. Repeat.**
-
-*Professional mindset, builder mentality, retro pixel energy.*
+<img src="https://skillicons.dev/icons?i=python,js,ts,react,nodejs,html,css,mongodb,mysql,git,github,vscode,linux&perline=7" alt="Tech Stack" />
 
 </div>
 
+### Also working with
+
+`Machine Learning` · `NLP` · `Transformers` · `REST APIs` · `Data Analysis` · `Git Workflows` · `Agile Development`
+
+---
+
+## 🏆 Featured Builds
+
+### 🧠 Recommendation System using Sentiment Analysis
+Hybrid recommendation work combining **sentiment analysis, NLP, collaborative/content-based methods, and recommendation logic** to make suggestions more context-aware.
+
+### 🌾 Crop Yield Prediction
+A machine-learning project using agricultural and environmental data to study features and build predictive models for **crop-yield forecasting**.
+
+### 🧭 Career OS
+A GitHub-based personal operating system for maintaining **goals, learning progress, projects, decisions, and shared AI context** as a structured source of truth.
+
+> More projects, experiments, and development work are available in my repositories.
+
+---
+
+## 📊 GitHub Analytics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=ahankhanpathan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ahan's GitHub Stats" />
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahankhanpathan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+
+<br/>
+
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=ahankhanpathan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+
+<br/>
+
+<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahankhanpathan&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+
+</div>
+
+---
+
+## 🕹️ Next Level
+
+```text
+[████████░░] Full-Stack Engineering
+[███████░░░] AI Engineering
+[██████░░░░] System Design
+[████████░░] Product Building
+```
+
+My goal is to become the kind of engineer who can **understand a problem deeply, design a strong solution, and ship it end-to-end**.
+
+---
+
+## 🤝 Multiplayer Mode
+
+I'm open to connecting with developers, engineers, builders, and people working on interesting software or AI products.
+
+<div align="center">
+
+<a href="https://www.linkedin.com/in/ahankhan-pathan-91959a265/"><img src="https://img.shields.io/badge/LinkedIn-Ahan%20Khan%20Pathan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+<a href="https://ahankhanpathan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ahankhanpathan.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
+<a href="mailto:ahankhan2953@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+
+<br/><br/>
+
+### ⭐ Code. Learn. Build. Repeat.
+
+`PLAYER 1 // ALWAYS LEVELING UP`
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e3a8a,100:0f172a&height=120&section=footer" alt="footer" />
+
+</div>
