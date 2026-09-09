@@ -1,10 +1,10 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:7c3aed&height=220&section=header&text=Ahan%20Khan%20Pathan&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineer%20%7C%20React%20%26%20TypeScript%20%7C%20AI%2FML&descAlignY=58&descAlign=50" alt="header" />
-
 # 👾 Hey, I'm Ahan
 
-<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=7C3AED&center=true&vCenter=true&width=900&lines=Software+Engineer+%2F+Full-Stack+Developer;React+%7C+TypeScript+%7C+Python;Building+AI-powered+products;Code.+Learn.+Build.+Repeat." alt="Typing SVG" />
+### Software Engineer · Full-Stack Developer · AI/ML Builder
+
+<img src="https://readme-typing-svg.demolab.com?font=Press+Start+2P&size=13&pause=1000&color=7C3AED&center=true&vCenter=true&width=900&lines=React+%7C+TypeScript+%7C+Python;Building+AI-powered+products;Full-Stack+%2B+AI+Engineering;Code.+Learn.+Build.+Repeat." alt="Typing SVG" />
 
 <br/>
 
@@ -16,6 +16,7 @@
 
 <img src="https://komarev.com/ghpvc/?username=ahankhanpathan&label=PROFILE%20VIEWS&color=7c3aed&style=flat-square" alt="profile views" />
 <img src="https://img.shields.io/github/followers/ahankhanpathan?label=FOLLOWERS&style=flat-square&color=0ea5e9" alt="followers" />
+<img src="https://img.shields.io/github/stars/ahankhanpathan?affiliations=OWNER&label=STARS&style=flat-square&color=f59e0b" alt="stars" />
 
 </div>
 
@@ -88,20 +89,17 @@ A GitHub-based personal operating system for maintaining **goals, learning progr
 
 ---
 
-## 📊 GitHub Analytics
+## 📊 GitHub Snapshot
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=ahankhanpathan&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Ahan's GitHub Stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahankhanpathan&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+<img src="https://img.shields.io/github/followers/ahankhanpathan?style=for-the-badge&logo=github&label=Followers" alt="GitHub followers" />
+<img src="https://img.shields.io/github/stars/ahankhanpathan?affiliations=OWNER&style=for-the-badge&logo=github&label=Stars" alt="GitHub stars" />
+<img src="https://img.shields.io/badge/Public%20Repos-16-7C3AED?style=for-the-badge&logo=github" alt="Public repositories" />
 
-<br/>
+<br/><br/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=ahankhanpathan&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-
-<br/>
-
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=ahankhanpathan&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+> GitHub's contribution graph and activity history are available directly on my profile below this README.
 
 </div>
 
@@ -126,16 +124,14 @@ I'm open to connecting with developers, engineers, builders, and people working 
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/ahankhan-pathan-91959a265/"><img src="https://img.shields.io/badge/LinkedIn-Ahan%20Khan%20Pathan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-<a href="https://ahankhanpathan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ahankhanpathan.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white" /></a>
-<a href="mailto:ahankhan2953@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+<a href="https://www.linkedin.com/in/ahankhan-pathan-91959a265/"><img src="https://img.shields.io/badge/LinkedIn-Ahan%20Khan%20Pathan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://ahankhanpathan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ahankhanpathan.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
+<a href="mailto:ahankhan2953@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
 
 ### ⭐ Code. Learn. Build. Repeat.
 
 `PLAYER 1 // ALWAYS LEVELING UP`
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:1e3a8a,100:0f172a&height=120&section=footer" alt="footer" />
 
 </div>
