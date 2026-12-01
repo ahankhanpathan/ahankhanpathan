@@ -25,7 +25,7 @@
 ## 🎮 Player 1 Loaded
 
 ```yaml
-name: Ahan Khan Pathan
+name: Ahankhan Pathan
 location: Ahmedabad, India
 education: B.Tech CSE @ Nirma University
 current_role: Junior Data Scientist (AI Engineer / GenAI Engineer)
@@ -152,7 +152,7 @@ I'm open to connecting around **AI engineering, GenAI systems, agentic workflows
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/ahankhan-pathan-91959a265/"><img src="https://img.shields.io/badge/LinkedIn-Ahan%20Khan%20Pathan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/ahankhan-pathan-91959a265/"><img src="https://img.shields.io/badge/LinkedIn-Ahankhan%20Pathan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="https://ahankhanpathan.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-ahankhanpathan.vercel.app-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:ahankhan2953@gmail.com"><img src="https://img.shields.io/badge/Email-Let's%20Talk-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
