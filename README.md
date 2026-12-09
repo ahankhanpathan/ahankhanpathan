@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/rick-astley.jpg" alt="Rick Astley at the microphone" width="320" />
+<img src="nice.gif" alt="Rick Astley animated GIF" width="320" />
 
 </div>
 
