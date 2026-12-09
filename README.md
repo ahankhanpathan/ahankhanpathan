@@ -1,5 +1,11 @@
 <div align="center">
 
+<img src="assets/rick-astley.jpg" alt="Rick Astley at the microphone" width="320" />
+
+</div>
+
+<div align="center">
+
 # 👾 Hey, I'm Ahan
 
 ### AI / GenAI Engineer · Junior Data Scientist · Production AI Builder
